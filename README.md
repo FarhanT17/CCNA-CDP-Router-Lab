@@ -36,5 +36,12 @@ telnet <router ip>
 Cisco Packet Tracer
 
 ## Screenshots
-<img width="1431" height="842" alt="Screenshot 2026-03-11 at 9 39 23 pm" src="https://github.com/user-attachments/assets/0fda92e9-c43b-4bc1-a8b8-87607a3d86c0" />
+<img width="1440" height="896" alt="Screenshot 2026-03-11 at 9 35 42 pm" src="https://github.com/user-attachments/assets/372d16e5-c719-4abe-a99f-b0fd124dcd51" />
+<img width="1399" height="760" alt="Screenshot 2026-03-11 at 9 36 35 pm" src="https://github.com/user-attachments/assets/e37a5e31-d227-404c-891a-1e5b01a91c20" />
+<img width="1425" height="859" alt="Screenshot 2026-03-11 at 9 37 58 pm" src="https://github.com/user-attachments/assets/b651cbac-f0f9-45fe-a77b-07543763c47d" />
+<img width="1431" height="842" alt="Screenshot 2026-03-11 at 9 39 23 pm" src="https://github.com/user-attachments/assets/920827be-4eb8-4fda-9744-aad2dfa8bcbc" />
+
+
+
+
 
