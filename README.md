@@ -34,3 +34,7 @@ telnet <router ip>
 ## Tools Used
 
 Cisco Packet Tracer
+
+## Screenshots
+<img width="1431" height="842" alt="Screenshot 2026-03-11 at 9 39 23 pm" src="https://github.com/user-attachments/assets/0fda92e9-c43b-4bc1-a8b8-87607a3d86c0" />
+
